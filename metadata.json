@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LexFlow  - Gestão Jurídica Inteligente",
+  "description": "Uma plataforma avançada para advogados e escritórios de advocacia, integrando gestão de processos, clientes, prazos e uma poderosa IA jurídica para análise de documentos e peticionamento.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
